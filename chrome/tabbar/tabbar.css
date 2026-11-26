@@ -575,7 +575,7 @@
 #tabbrowser-tabs #tabs-newtab-button
 {
 	margin-inline-start: 4px !important;
-	margin-bottom: -8px !important;
+	padding-top: 12px !important;
 }
 
 #tabbrowser-tabs[overflow] .tabbrowser-arrowscrollbox
@@ -677,4 +677,16 @@ spacer[part="overflow-end-indicator"]
 
 #TabsToolbar {
     margin-top: -8px !important;
+}
+
+#alltabs-button{
+  padding-top: 5px !important;
+}
+
+#tabbrowser-tabs{
+  padding-top: 2px !important;
+}
+
+#alltabs-button{
+  padding-top: 13px !important;
 }
